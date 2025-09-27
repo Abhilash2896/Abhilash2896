@@ -11,7 +11,12 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Abhilash2896](https://github.com/Abhilash2896)
 
-- 💬 Ask me about **Data Analysis || Python || Machine Learning || Power BI || SQL || Data Visualization || DAX || Microsoft Excel**
+- 💬 Ask me about ****I am pursuing hands-on experience as a Data Analyst Intern at Kryptora Infotech. I’m building skills in tools like Python, SQL, Power BI, Excel, and DAX, and have worked on real-world dashboards including:
+📊 Stephen Curry Shot Analysis Dashboard (Power BI)
+🛒 E-commerce Sales Dashboard (Power BI)
+📈 HR Analytics Dashboard (Power BI)**
+
+**🔧 Skills: Power BI, Python, SQL, Microsoft Excel, DAX, Data Visualization, Technical Recruitment, Stakeholder Management, Dashboarding**
 
 - 📫 How to reach me **Abhilashchauhary28@gmail.com**
 
